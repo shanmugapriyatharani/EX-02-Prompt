@@ -1,76 +1,265 @@
 # EX-02-Cross-Platform-Prompting-Evaluating-Diverse-Techniques-in-AI-Powered-Text-Summarization
 
+
+NAME: RITHIK V
+
+REGISTER NO. 212223230171
+
+
+
 ## AIM
-To evaluate and compare the effectiveness of prompting techniques (zero-shot, few-shot, chain-of-thought, role-based) across different AI platforms (e.g., ChatGPT, Gemini, Claude, Copilot) in a specific task: text summarization.
 
-## Scenario:
-You are part of a content curation team for an educational platform thaat delivers quick summaries of research papers to undergraduate students. Your task is to summarize a 500-word technical article on "The Basics of Blockchain Technology" using multiple AI platforms and prompting strategies.
+To analyze and compare the performance of various prompting techniques (**Zero-Shot, Few-Shot, Chain-of-Thought, and Role-Based Prompting**) across different AI platforms (**ChatGPT, Gemini, Claude AI, and Microsoft Copilot**) for the purpose of **text summarization**.
 
-Your goal is to determine which combination of prompting technique + platform provides the best summary in terms of:
+---
 
-Accuracy
+# Scenario
 
-Coherence
+You are a member of a content development team for an online learning platform that delivers simplified summaries of research articles to undergraduate students.
 
-Simplicity
+The objective is to summarize a **500-word technical article** on **"The Basics of Blockchain Technology"** using multiple AI platforms and prompting methods.
 
-Speed
+The generated summaries are assessed based on these factors:
 
-User experience
+- Accuracy
+- Coherence
+- Simplicity
+- Speed
+- User Experience
 
-## Algorithm
+---
 
-The experiment begins by defining the use case, which is to evaluate different AI platforms on a common task such as summarizing or answering a technical question. A uniform prompt is prepared to ensure fairness across platforms like ChatGPT, Claude, Bard, Cohere Command, and Meta. The same prompt is then given to each AI tool under identical conditions, and the responses are collected. After gathering the outputs, the responses are evaluated based on accuracy, clarity, depth, relevance, and response time. The performance of each platform is then compared using these evaluation criteria, and the results are recorded in a comparison table. Finally, the overall findings are analyzed to determine which platform provides the most effective response for the given use case, and the conclusions are documented in the report.
+# Prompting Techniques Used
 
-## Result
-## Outputs from Different AI Platforms:
-## ChatGPT:
-Machine Learning, according to ChatGPT, is best understood as a branch of Artificial Intelligence that allows systems to detect patterns in large datasets and make predictions without relying on explicitly written rules. Instead of following fixed, human-coded instructions, a machine learning model improves progressively as it encounters more examples over time. For instance, ChatGPT highlights the spam detection system in email services. By training on thousands of labeled examples of “spam” and “not spam,” the model automatically learns how to distinguish between the two and applies this knowledge to filter new, unseen emails. This explanation is highly structured, technically accurate, and framed in an academic tone. It is particularly useful for undergraduate students who want a clear yet slightly formal introduction to the concept.
+## 1. Basic Prompt
 
-<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/e61be195-abab-40eb-ad35-49a680abe409" />
+### Prompt Used
+```text
+Provide a summary of the following article on "The Basics of Blockchain Technology" in around 150 words.
+
+The summary should:
+
+Include the key ideas.
+Be understandable for undergraduate students.
+Preserve the original meaning.
+
+Article:
+[Paste the article here]
+```
+
+## 2. Role Prompt
+
+### Prompt Used
+``` text
+Assume you are a university lecturer teaching Blockchain Technology to first-year engineering students.
+
+Read the article below and prepare a summary of approximately 150 words.
+
+Requirements:
+
+Write in simple language.
+Emphasize the important concepts.
+Minimize technical terminology where possible.
+
+Article:
+[Paste the article here]
+```
+
+## 3. Context Prompt
+
+### Prompt Used
+
+``` text 
+You are creating concise revision material for an educational platform designed for undergraduate students.
+
+Read the following Blockchain Technology article and produce a summary of about 150 words.
+
+The summary should:
+
+Cover the essential concepts.
+Remain accurate and well-organized.
+Help students review the topic efficiently before exams.
+
+Article:
+[Paste the article here]
+```
 
 
-## Claude:
-Claude explains Machine Learning in a more conversational and analogy-driven style. It frames the concept as teaching computers to learn from examples, much like training a student by practice rather than by memorizing rigid instructions. This perspective makes the explanation approachable and intuitive for beginners who might otherwise find technical definitions overwhelming. Claude provides the relatable example of Netflix recommendations. By observing a user’s viewing history and analyzing the patterns of similar users, Netflix predicts and suggests movies or shows the person may like. The analogy of “training a student” makes Claude’s explanation student-friendly and engaging, although it trades some technical depth for simplicity.
+## 4. Constraint Prompt
 
-<img width="485" height="104" alt="image" src="https://github.com/user-attachments/assets/74410643-b608-4fff-ac44-578194a66878" />
+### Prompt Used
 
-## Bard/Gemini:
-Bard approaches the concept of Machine Learning from a highly practical lens, emphasizing its role in real-world applications. It explains ML as a process where computers enhance their performance by analyzing large volumes of data and identifying patterns, thereby creating their own set of rules instead of being explicitly programmed. The example provided is Google Maps traffic prediction, which is a service widely used and understood by students. By analyzing past traffic data and current conditions, Maps is able to forecast congestion and suggest the fastest available route. Bard’s explanation is straightforward and realistic, giving learners a clear view of how ML affects their daily lives. It is particularly effective for students who prefer practical use cases over theoretical detail.
+``` text 
+Summarize the following article on Blockchain Technology while following these conditions:
 
-<img width="312" height="112" alt="image" src="https://github.com/user-attachments/assets/264e03a7-b9a3-4ba3-9315-9cea3f8a5dfb" />
+Limit the summary to 150 words
+Use clear and simple English
+Avoid bullet points
+Suitable for first-year undergraduate students
+Keep the original meaning intact
+Mention only the essential concepts
 
-## Cohere Command:
-Cohere defines Machine Learning in a very simple and concise manner, focusing on its adaptability and predictive capabilities. It highlights that, unlike traditional programming where rules are predefined, ML systems learn to recognize trends and update their predictions when new information arrives. Cohere provides the example of product recommendations on e-commerce platforms. When a user buys a phone, the system is able to suggest complementary items such as headphones, chargers, or covers by analyzing the purchasing behavior of other customers. This explanation is minimal and easy to understand, making it useful for absolute beginners who are just getting introduced to the field. However, its brevity also means it lacks the depth and layered detail seen in ChatGPT or Bard’s responses.
+Article:
+[Paste the article here]
+```
 
-<img width="394" height="128" alt="image" src="https://github.com/user-attachments/assets/4dfddd00-45a3-4037-bb16-a8de778d8abb" />
+## 5. Output Format Prompt
 
-## Meta (LLaMA):
-Meta’s LLaMA describes Machine Learning as a method for systems to automatically improve accuracy and performance over time through exposure to data, without being explicitly coded with rules. The explanation is straightforward and emphasizes the progressive learning aspect of ML. The example provided is voice assistants like Siri and Alexa, which gradually adapt to a user’s speech, accent, and phrasing patterns, becoming more accurate as they are used. This example is relatable and clearly demonstrates the real-world utility of ML. However, the explanation remains somewhat generic and less polished compared to ChatGPT’s academic depth or Claude’s analogy-driven style. It is best suited for readers who want a direct and correct answer without much extra framing.
+### Prompt Used
 
-<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/47677248-7061-40a2-abf6-f6987a700c19" />
+``` text 
+Summarize the following article on Blockchain Technology.
 
-## Comparison Table:
-| **AI Platform**             | **Role/Personality Style** | **Strength**                                | **Weakness**                         | **Example Used**               | **Best Suited For**                    |
-| --------------------------- | -------------------------- | ------------------------------------------- | ------------------------------------ | ------------------------------ | -------------------------------------- |
-| **ChatGPT (OpenAI)**        | 🧑‍🏫 Professor            | Clear, structured, academically strong      | Slightly formal, less conversational | Email spam detection           | Classroom explanations, detailed notes |
-| **Claude (Anthropic)**      | 👩‍🎓 Friendly Tutor       | Relatable, uses analogies, student-friendly | Less technical depth                 | Netflix recommendations        | Beginners, casual learners             |
-| **Bard/Gemini (Google)**    | 🗺️ Practical Guide        | Real-world focus, connects with daily apps  | Less detailed in theory              | Google Maps traffic prediction | Learners who like applied knowledge    |
-| **Cohere Command (Cohere)** | 📝 Minimalist Explainer    | Simple, direct, quick to grasp              | Limited depth, less engaging         | E-commerce product suggestions | Quick introductions, short sessions    |
-| **Meta (LLaMA/AI)**         | 🎤 Generalist Speaker      | Correct, engaging, uses familiar tools      | Generic, lacks uniqueness            | Voice assistants (Siri, Alexa) | General overviews, casual audiences    |
+Present the output using the following format:
 
-## Comparison chart Visualise:
+Title:
+Summary:
+Key Concepts:
 
-<img width="1980" height="1180" alt="image" src="https://github.com/user-attachments/assets/07858884-e330-4524-ae15-f3d3866a330c" />
+Concept 1
+Concept 2
+Concept 3
+Conclusion:
+
+Requirements:
+
+Around 150 words
+Easy to understand
+Appropriate for undergraduate students
+
+Article:
+[Paste the article here]
+```
 
 
-## Result:
 
-The experiment successfully compared ChatGPT, Claude, Bard, Cohere Command, and Meta on the technical question answering task.
+# AI Platform Evaluation
 
-ChatGPT and Claude gave the most accurate and clear explanations, suitable for undergraduates.
+## ChatGPT + Zero-Shot Prompting
 
-Bard provided highly practical real-world examples.
+### Prompt Used
 
-Cohere and Meta were simpler but slightly less detailed.
-Overall, ChatGPT and Claude performed best for clarity and
+``` text 
+Summarize the following Blockchain Technology article using simple language suitable for undergraduate students.
+```
+
+
+### Summary Generated
+
+> Blockchain is a distributed digital ledger that securely stores data across multiple computers instead of relying on a single authority. Information is organized into linked blocks protected through cryptography, ensuring security and transparency. The technology is widely used in cryptocurrencies such as Bitcoin and is also applied in sectors including banking, healthcare, and supply chain management. Although blockchain offers improved trust and security, it still faces issues related to scalability and high energy consumption.
+
+### Evaluation
+
+| **CriterionResult** |           |
+| ------------------- | --------- |
+| Accuracy            | High      |
+| Coherence           | Good      |
+| Simplicity          | Excellent |
+| Speed               | Very Fast |
+| User Experience     | Excellent |
+
+---
+
+## Gemini + Few-Shot Prompting
+
+### Prompt Used
+
+``` text 
+Review the following sample summaries and create a summary of the blockchain article in the same style.
+```
+
+
+### Summary Generated
+
+> Blockchain is a decentralized digital ledger that stores records in interconnected blocks. Since every participant shares the same version of the data, the system becomes transparent and resistant to tampering. It is the foundation of cryptocurrency networks and also supports applications in finance, healthcare, and logistics. Despite its benefits, blockchain continues to face limitations such as slower processing speeds and increased energy requirements.
+
+### Evaluation
+
+| **CriterionResult** |           |
+| ------------------- | --------- |
+| Accuracy            | Very High |
+| Coherence           | Excellent |
+| Simplicity          | Moderate  |
+| Speed               | Fast      |
+| User Experience     | Good      |
+
+---
+
+## Claude AI + Chain-of-Thought Prompting
+
+### Prompt Used
+
+Carefully analyze the article, identify the main concepts step by step, and then prepare a concise summary suitable for undergraduate students.
+
+
+### Summary Generated
+
+> Blockchain is a decentralized ledger technology that records transactions securely across a network of computers. Transactions are grouped into blocks, which are linked together using cryptographic hashes to maintain integrity. Consensus mechanisms such as Proof of Work and Proof of Stake ensure secure validation of transactions. Blockchain is extensively used in cryptocurrency systems and has growing applications in banking, healthcare, and supply chain management. Its primary strengths include transparency and security, while scalability and energy consumption remain significant challenges.
+
+### Evaluation
+
+| **CriterionResult** |           |
+| ------------------- | --------- |
+| Accuracy            | Excellent |
+| Coherence           | Excellent |
+| Simplicity          | Good      |
+| Speed               | Moderate  |
+| User Experience     | Very Good |
+
+---
+
+## Microsoft Copilot + Role-Based Prompting
+
+### Prompt Used
+
+Act as a university instructor and provide a brief explanation of blockchain technology for undergraduate students.
+
+
+### Summary Generated
+
+> Blockchain is a digital technology that stores information in connected blocks across multiple computer systems. Because the information is shared among many participants, it is highly secure and difficult to alter. The technology reduces dependence on central authorities while improving transparency and trust. Blockchain is widely used in cryptocurrency and financial applications, although concerns such as energy usage and transaction speed continue to exist.
+
+### Evaluation
+
+| **CriterionResult** |           |
+| ------------------- | --------- |
+| Accuracy            | Good      |
+| Coherence           | Good      |
+| Simplicity          | Excellent |
+| Speed               | Fast      |
+| User Experience     | Good      |
+
+---
+
+# Comparison Table
+
+| **AI PlatformPrompting TechniqueAccuracyCoherenceSimplicitySpeedUser Experience** |                  |           |           |           |           |           |
+| --------------------------------------------------------------------------------- | ---------------- | --------- | --------- | --------- | --------- | --------- |
+| ChatGPT                                                                           | Zero-Shot        | High      | Good      | Excellent | Very Fast | Excellent |
+| Gemini                                                                            | Few-Shot         | Very High | Excellent | Moderate  | Fast      | Good      |
+| Claude AI                                                                         | Chain-of-Thought | Excellent | Excellent | Good      | Moderate  | Very Good |
+| Microsoft Copilot                                                                 | Role-Based       | Good      | Good      | Excellent | Fast      | Good      |
+
+---
+
+# Overall Findings
+
+| **PlatformKey StrengthLimitation** |                                                    |                                              |
+| ---------------------------------- | -------------------------------------------------- | -------------------------------------------- |
+| ChatGPT                            | Delivers an excellent combination of clarity, readability, and speed | Provides slightly fewer technical details than Claude AI |
+| Gemini                             | Produces organized and highly accurate summaries | Uses somewhat more advanced technical terms |
+| Claude AI                          | Generates the most detailed and logically consistent summaries | Takes a little longer to generate responses |
+| Microsoft Copilot                  | Offers concise and beginner-friendly explanations | Covers fewer details compared to Claude AI and Gemini |
+
+---
+
+# Final Result
+
+Different prompting techniques were tested across several AI platforms for summarizing a technical article on **Blockchain Technology**.
+
+The experiment led to the following conclusions:
+
+- **Claude AI with Chain-of-Thought Prompting** created the most accurate, coherent, and well-structured summaries by first identifying the core concepts before generating the final response.
+- **ChatGPT with Zero-Shot Prompting** provided the best combination of simplicity, readability, response speed, and overall user experience, making it an excellent choice for undergraduate learners.
+- **Gemini with Few-Shot Prompting** produced accurate and well-organized summaries, although the language was slightly more technical.
+- **Microsoft Copilot with Role-Based Prompting** generated short, easy-to-understand summaries that were beginner-friendly but contained fewer technical details.
