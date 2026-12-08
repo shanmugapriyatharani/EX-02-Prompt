@@ -1,9 +1,9 @@
 # EX-02-Cross-Platform-Prompting-Evaluating-Diverse-Techniques-in-AI-Powered-Text-Summarization
 
 
-NAME: RITHIK V
+NAME: SHANMUGA PRIYA T 
 
-REGISTER NO. 212223230171
+REGISTER NO. 212223045003
 
 
 
